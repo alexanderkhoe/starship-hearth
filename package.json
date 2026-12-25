@@ -1,0 +1,12 @@
+{
+  "name": "starship-hearth",
+  "version": "1.0.0",
+  "description": "Cozy interactive starship plasma hearth fireplace",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
